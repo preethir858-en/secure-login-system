@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Verify MFA{% endblock %}
+{% block content %}
+<div class="card">
+  <h2>Two-factor authentication</h2>
+  <p class="hint">Enter the 6-digit code from your authenticator app.</p>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label for="code">Code</label>
+    <input id="code" name="code" inputmode="numeric" maxlength="7" required autofocus autocomplete="one-time-code">
+    <button type="submit">Verify</button>
+  </form>
+</div>
+{% endblock %}

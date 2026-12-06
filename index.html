@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login</title>
+<link rel="stylesheet" href="./secure-login-system_files/style.css">
+</head>
+<body>
+<nav>
+  <span class="brand">🔐 SecureAuth</span>
+  <div>
+    
+      <a href="http://127.0.0.1:5000/login">Login</a>
+      <a href="http://127.0.0.1:5000/register">Register</a>
+    
+  </div>
+</nav>
+<div class="wrap ">
+  
+    <div class="flash info">Logged out.</div>
+  
+  
+<div class="card">
+  <h2>Log in</h2>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="IjVmMjU1NTQ5MjA3NzM1ZGQ2NGM3NDQ0NWQ1M2YwNDRiZDM2NjgxZTEi.axVXfg.KStHOGyOcQ5e0bSPt_fdCfyi-qg">
+    <label for="username">Username</label>
+    <input id="username" name="username" required="" maxlength="30" autofocus="">
+    <label for="pw">Password</label>
+    <input id="pw" name="password" type="password" required="" autocomplete="current-password">
+    <button type="submit">Login</button>
+  </form>
+  <p class="hint">No account? <a href="http://127.0.0.1:5000/register" style="color:#38bdf8">Register</a></p>
+</div>
+
+</div>
+<script src="./secure-login-system_files/app.js.download"></script>
+
+</body></html>
