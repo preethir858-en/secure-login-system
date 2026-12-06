@@ -1,0 +1,7 @@
+Flask==3.0.3
+Flask-WTF==1.2.1
+Flask-Limiter==3.8.0
+argon2-cffi==23.1.0
+pyotp==2.9.0
+qrcode[pil]==7.4.2
+python-dotenv==1.0.1
